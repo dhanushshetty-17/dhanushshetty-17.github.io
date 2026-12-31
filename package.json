@@ -1,0 +1,30 @@
+{
+  "name": "dhanush-shetty-portfolio",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "prebuild": "node scripts/sync-github.mjs",
+    "build": "next build",
+    "typecheck": "tsc --noEmit --incremental false",
+    "sync:github": "node scripts/sync-github.mjs",
+    "postbuild": "node scripts/fix-windows-export.mjs"
+  },
+  "dependencies": {
+    "next": "16.5.1",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "20.14.10",
+    "@types/react": "19.3.3",
+    "@types/react-dom": "19.3.0",
+    "typescript": "5.5.3"
+  },
+  "engines": {
+    "node": ">=20.9.0"
+  },
+  "overrides": {
+    "source-map-js": "^1.2.2"
+  }
+}

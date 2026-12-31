@@ -1,0 +1,114 @@
+{
+  "repos": [
+    {
+      "name": "Almost-There",
+      "url": "https://github.com/dhanushshetty-17/Almost-There",
+      "language": "JavaScript",
+      "description": "Almost There! is a full-stack interactive game built with React, Node.js, Express, and MongoDB, featuring gameplay, scoring, and persistent leaderboard data",
+      "pushedAt": "2026-08-06T13:07:43Z",
+      "fork": false,
+      "archived": false,
+      "stars": 0
+    },
+    {
+      "name": "Apex-Validator",
+      "url": "https://github.com/dhanushshetty-17/Apex-Validator",
+      "language": "JavaScript",
+      "description": "A full-stack email and phishing URL detector with risk scoring, explainable warnings, and analytics.",
+      "pushedAt": "2026-09-04T11:22:00Z",
+      "fork": false,
+      "archived": false,
+      "stars": 0
+    },
+    {
+      "name": "dhanushshetty-17",
+      "url": "https://github.com/dhanushshetty-17/dhanushshetty-17",
+      "language": null,
+      "description": null,
+      "pushedAt": "2026-12-12T14:34:01Z",
+      "fork": false,
+      "archived": false,
+      "stars": 0
+    },
+    {
+      "name": "End-to-End-Time-Series-Forecasting-System",
+      "url": "https://github.com/dhanushshetty-17/End-to-End-Time-Series-Forecasting-System",
+      "language": "Python",
+      "description": null,
+      "pushedAt": "2026-05-07T16:33:31Z",
+      "fork": false,
+      "archived": false,
+      "stars": 0
+    },
+    {
+      "name": "Event-Ticketing-System",
+      "url": "https://github.com/dhanushshetty-17/Event-Ticketing-System",
+      "language": "Java",
+      "description": "Full-stack event ticketing and seat reservation system built with Spring Boot, React, PostgreSQL, Redis, and RabbitMQ.",
+      "pushedAt": "2026-11-12T17:29:43Z",
+      "fork": false,
+      "archived": false,
+      "stars": 0
+    },
+    {
+      "name": "FashionMNIST-Neural-Models-Lab",
+      "url": "https://github.com/dhanushshetty-17/FashionMNIST-Neural-Models-Lab",
+      "language": "Python",
+      "description": "Python and NumPy implementation of core deep learning models for Fashion-MNIST, including classification, reconstruction, and unsupervised feature learning.",
+      "pushedAt": "2026-04-22T06:27:36Z",
+      "fork": false,
+      "archived": false,
+      "stars": 0
+    },
+    {
+      "name": "Micro-SaaS",
+      "url": "https://github.com/dhanushshetty-17/Micro-SaaS",
+      "language": "JavaScript",
+      "description": "Invoice management application for freelancers to create, manage, send, and track invoices, with secure authentication, Stripe payments, PDF generation, and PostgreSQL integration. Built using Next.js, React, TypeScript, Node.js, Express, and Docker.",
+      "pushedAt": "2026-11-18T19:07:06Z",
+      "fork": false,
+      "archived": false,
+      "stars": 0
+    },
+    {
+      "name": "NEXUS-AI-Security-System",
+      "url": "https://github.com/dhanushshetty-17/NEXUS-AI-Security-System",
+      "language": "Python",
+      "description": "Real-time AI security and threat detection engine utilizing Computer Vision, Audio Classification, and Generative AI to automate surveillance.",
+      "pushedAt": "2026-12-10T06:12:09Z",
+      "fork": false,
+      "archived": false,
+      "stars": 0
+    },
+    {
+      "name": "RoleFit-Intelligence",
+      "url": "https://github.com/dhanushshetty-17/RoleFit-Intelligence",
+      "language": "Python",
+      "description": "A full-stack micro SaaS for freelancer invoice tracking, featuring a Next.js frontend and an Express backend for managing invoices, clients, and payments.",
+      "pushedAt": "2026-07-01T12:02:42Z",
+      "fork": false,
+      "archived": false,
+      "stars": 0
+    },
+    {
+      "name": "Suspicious_Bag_Detection",
+      "url": "https://github.com/dhanushshetty-17/Suspicious_Bag_Detection",
+      "language": "Python",
+      "description": null,
+      "pushedAt": "2026-04-16T16:13:46Z",
+      "fork": false,
+      "archived": false,
+      "stars": 0
+    },
+    {
+      "name": "Tnsif",
+      "url": "https://github.com/dhanushshetty-17/Tnsif",
+      "language": "Java",
+      "description": null,
+      "pushedAt": "2026-07-08T06:28:22Z",
+      "fork": false,
+      "archived": false,
+      "stars": 0
+    }
+  ]
+}
